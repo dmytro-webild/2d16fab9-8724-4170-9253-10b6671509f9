@@ -21,7 +21,7 @@ export default function LandingPage() {
       borderRadius="pill"
       contentWidth="medium"
       sizing="medium"
-      background="blurBottom"
+      background="circleGradient"
       cardStyle="glass-elevated"
       primaryButtonStyle="radial-glow"
       secondaryButtonStyle="solid"
@@ -44,7 +44,7 @@ export default function LandingPage() {
         <HeroLogoBillboardSplit
           logoText="Creative Studio"
           description="Award-winning social media strategies that transform brands into industry leaders. We combine data-driven insights with creative excellence to deliver measurable results for ambitious brands."
-          background={{ variant: "blurBottom" }}
+          background={{ variant: "plain" }}
           buttons={[
             { text: "View Our Work", href: "#portfolio" },
             { text: "Schedule Consultation", href: "#contact" }
@@ -166,7 +166,7 @@ export default function LandingPage() {
               id: "4",              value: "12 Years",              title: "Industry Experience",              description: "Proven track record of excellence",              icon: Award
             }
           ]}
-          gridVariant="four-items-2x2-equal-grid"
+          gridVariant="uniform-all-items-equal"
           animationType="slide-up"
           title="Industry-Leading Results"
           description="We measure success by your growth. Our metrics prove our commitment to delivering exceptional outcomes."
@@ -248,7 +248,7 @@ export default function LandingPage() {
           description="Schedule a free consultation with our team and discover how we can transform your brand's social media strategy."
           tagIcon={Sparkles}
           tagAnimation="slide-up"
-          background={{ variant: "blurBottom" }}
+          background={{ variant: "plain" }}
           useInvertedBackground={true}
           imageSrc="http://img.b2bpic.net/free-photo/goals-oriented-women-hold-online-business-meeting-via-video-call_482257-118626.jpg"
           imageAlt="Professional team in modern office workspace"
